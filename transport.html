@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>En savoir plus - Transport | GO GROUPE</title>
+
+    <style>
+
+        /* ================= RESET ================= */
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            background:#f5f7fa;
+            color:#222;
+            line-height:1.7;
+        }
+
+        /* ================= HEADER ================= */
+
+        header{
+            background:#0f172a;
+            padding:20px 8%;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+
+        header h1{
+            color:white;
+            font-size:30px;
+        }
+
+        nav ul{
+            display:flex;
+            gap:25px;
+            list-style:none;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            transition:0.3s;
+        }
+
+        nav a:hover{
+            color:#00b894;
+        }
+
+        /* ================= HERO ================= */
+
+        .hero{
+            height:65vh;
+
+            background:
+            linear-gradient(rgba(0,0,0,0.6),
+            rgba(0,0,0,0.6)),
+            url('https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?q=80&w=1400&auto=format&fit=crop')
+            center/cover;
+
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            text-align:center;
+            color:white;
+            padding:20px;
+        }
+
+        .hero h2{
+            font-size:65px;
+            margin-bottom:20px;
+        }
+
+        .hero p{
+            font-size:22px;
+            max-width:800px;
+            margin:auto;
+        }
+
+        /* ================= ABOUT ================= */
+
+        .about{
+            padding:100px 8%;
+            background:white;
+        }
+
+        .about-container{
+            display:grid;
+            grid-template-columns:repeat(auto-fit, minmax(350px,1fr));
+            gap:50px;
+            align-items:center;
+        }
+
+        .about-image img{
+            width:100%;
+            border-radius:20px;
+            box-shadow:0 10px 25px rgba(0,0,0,0.15);
+        }
+
+        .about-text h3{
+            font-size:40px;
+            margin-bottom:20px;
+            color:#111827;
+        }
+
+        .about-text p{
+            margin-bottom:20px;
+            color:#555;
+            font-size:17px;
+        }
+
+        /* ================= FEATURES ================= */
+
+        .features{
+            margin-top:70px;
+        }
+
+        .features h3{
+            text-align:center;
+            font-size:38px;
+            margin-bottom:40px;
+            color:#00b894;
+        }
+
+        .feature-grid{
+            display:grid;
+            grid-template-columns:repeat(auto-fit, minmax(250px,1fr));
+            gap:30px;
+        }
+
+        .feature-box{
+            background:#f5f7fa;
+            padding:35px;
+            border-radius:20px;
+            text-align:center;
+            transition:0.3s;
+        }
+
+        .feature-box:hover{
+            transform:translateY(-10px);
+            box-shadow:0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        .feature-box h4{
+            font-size:24px;
+            margin-bottom:15px;
+            color:#111827;
+        }
+
+        .feature-box p{
+            color:#666;
+        }
+
+        /* ================= STATS ================= */
+
+        .stats{
+            margin-top:80px;
+
+            display:grid;
+            grid-template-columns:repeat(auto-fit, minmax(220px,1fr));
+            gap:25px;
+        }
+
+        .stat-box{
+            background:#00b894;
+            color:white;
+            padding:40px;
+            border-radius:20px;
+            text-align:center;
+        }
+
+        .stat-box h4{
+            font-size:45px;
+            margin-bottom:10px;
+        }
+
+        .stat-box p{
+            font-size:18px;
+        }
+
+        /* ================= CTA ================= */
+
+        .cta{
+            margin-top:90px;
+            background:#0f172a;
+            color:white;
+            padding:60px;
+            border-radius:25px;
+            text-align:center;
+        }
+
+        .cta h3{
+            font-size:40px;
+            margin-bottom:20px;
+        }
+
+        .cta p{
+            max-width:700px;
+            margin:auto;
+            margin-bottom:30px;
+            color:#d1d5db;
+        }
+
+        .btn{
+            display:inline-block;
+            padding:15px 35px;
+            background:#00b894;
+            color:white;
+            text-decoration:none;
+            border-radius:40px;
+            font-weight:bold;
+            transition:0.3s;
+        }
+
+        .btn:hover{
+            background:#019270;
+        }
+
+        /* ================= FOOTER ================= */
+
+        footer{
+            background:#0f172a;
+            color:white;
+            text-align:center;
+            padding:25px;
+            margin-top:70px;
+        }
+
+        /* ================= RESPONSIVE ================= */
+
+        @media(max-width:768px){
+
+            header{
+                flex-direction:column;
+                gap:15px;
+            }
+
+            nav ul{
+                flex-wrap:wrap;
+                justify-content:center;
+            }
+
+            .hero h2{
+                font-size:42px;
+            }
+
+            .hero p{
+                font-size:18px;
+            }
+
+            .about{
+                padding:70px 5%;
+            }
+
+            .about-text{
+                text-align:center;
+            }
+
+            .cta{
+                padding:40px 20px;
+            }
+
+            .cta h3{
+                font-size:30px;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header>
+
+        <h1>GO GROUPE</h1>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="transport.html">Transport</a></li>
+                <li><a href="projets.html">Projets</a></li>
+                <li><a href="contacts.html">Contact</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero">
+
+        <div>
+
+            <h2>Transport & Logistique</h2>
+
+            <p>
+                GO GROUPE développe des solutions
+                logistiques modernes pour répondre
+                aux besoins des entreprises et des marchés.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+
+    <section class="about">
+
+        <div class="about-container">
+
+            <div class="about-image">
+
+                <img src="https://www.vitadis.com/wp-content/uploads/2023/11/VITADIS-Transport-routier-de-marchandises.jpg" alt="Transport">
+
+            </div>
+
+            <div class="about-text">
+
+                <h3>Pourquoi choisir GO GROUPE ?</h3>
+
+                <p>
+                    Grâce à notre expertise dans le domaine
+                    du transport et de la logistique,
+                    nous accompagnons les entreprises
+                    dans la gestion efficace de leurs
+                    marchandises et opérations commerciales.
+                </p>
+
+                <p>
+                    Nous proposons des solutions modernes
+                    adaptées aux besoins du marché national
+                    et international avec un haut niveau
+                    de sécurité et de performance.
+                </p>
+
+                <p>
+                    Notre priorité est d’assurer des services
+                    rapides, fiables et professionnels afin
+                    de garantir la satisfaction de nos clients.
+                </p>
+
+                <a href="#" class="btn">
+                    Demander un devis
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- ================= FEATURES ================= -->
+
+        <div class="features">
+
+            <h3>Nos points forts</h3>
+
+            <div class="feature-grid">
+
+                <div class="feature-box">
+
+                    <h4>Transport sécurisé</h4>
+
+                    <p>
+                        Protection et suivi des marchandises
+                        pendant toutes les opérations.
+                    </p>
+
+                </div>
+
+                <div class="feature-box">
+
+                    <h4>Livraison rapide</h4>
+
+                    <p>
+                        Délais optimisés grâce à une
+                        organisation logistique performante.
+                    </p>
+
+                </div>
+
+                <div class="feature-box">
+
+                    <h4>Logistique moderne</h4>
+
+                    <p>
+                        Gestion intelligente des flux
+                        et du stockage des produits.
+                    </p>
+
+                </div>
+
+                <div class="feature-box">
+
+                    <h4>Support professionnel</h4>
+
+                    <p>
+                        Une équipe disponible pour
+                        accompagner chaque client.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- ================= STATS ================= -->
+
+        <div class="stats">
+
+            <div class="stat-box">
+
+                <h4>500+</h4>
+
+                <p>Livraisons réalisées</p>
+
+            </div>
+
+            <div class="stat-box">
+
+                <h4>20+</h4>
+
+                <p>Partenaires logistiques</p>
+
+            </div>
+
+            <div class="stat-box">
+
+                <h4>24/7</h4>
+
+                <p>Suivi des opérations</p>
+
+            </div>
+
+            <div class="stat-box">
+
+                <h4>100%</h4>
+
+                <p>Satisfaction client</p>
+
+            </div>
+
+        </div>
+
+        <!-- ================= CTA ================= -->
+
+        <div class="cta">
+
+            <h3>Besoin d’un partenaire logistique ?</h3>
+
+            <p>
+                GO GROUPE vous accompagne avec des
+                solutions de transport modernes,
+                efficaces et adaptées à vos besoins.
+            </p>
+
+            <a href="#" class="btn">
+                Contactez-nous
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <p>
+            © 2026 GO GROUPE - Tous droits réservés
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

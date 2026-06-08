@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GO TELECOMS - GO GROUPE</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
+
+        body{
+            background:#f5f7fa;
+            color:#333;
+            line-height:1.6;
+        }
+
+        /* ================= HEADER ================= */
+
+        header{
+            background:#071c35;
+            padding:20px 8%;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            flex-wrap:wrap;
+        }
+
+        .logo{
+            display:flex;
+            align-items:center;
+            gap:15px;
+            color:white;
+        }
+
+        .logo img{
+            width:70px;
+            height:70px;
+            border-radius:50%;
+        }
+
+        nav ul{
+            list-style:none;
+            display:flex;
+            gap:25px;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            font-weight:bold;
+            transition:0.3s;
+        }
+
+        nav a:hover{
+            color:#00b894;
+        }
+
+        /* ================= HERO ================= */
+
+        .hero{
+            height:500px;
+
+            background:
+            linear-gradient(rgba(0,0,0,0.6),
+            rgba(0,0,0,0.6)),
+            url('https://gogroupes.com/upload/shutterstock_95662675-800x420.jpg');
+
+            background-size:cover;
+            background-position:center;
+
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            text-align:center;
+
+            color:white;
+            padding:20px;
+        }
+
+        .hero-content h2{
+            font-size:60px;
+            margin-bottom:20px;
+        }
+
+        .hero-content p{
+            font-size:22px;
+            max-width:750px;
+        }
+
+        /* ================= ABOUT ================= */
+
+        .about{
+            width:90%;
+            margin:auto;
+            padding:80px 0;
+
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+            gap:50px;
+            align-items:center;
+        }
+
+        .about img{
+            width:100%;
+            border-radius:15px;
+            box-shadow:0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .about-text h2{
+            color:#071c35;
+            font-size:42px;
+            margin-bottom:20px;
+        }
+
+        .about-text p{
+            color:#555;
+            margin-bottom:15px;
+        }
+
+        /* ================= SERVICES ================= */
+
+        .services{
+            background:white;
+            padding:80px 8%;
+        }
+
+        .services-title{
+            text-align:center;
+            margin-bottom:50px;
+        }
+
+        .services-title h2{
+            font-size:42px;
+            color:#071c35;
+        }
+
+        .services-container{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+            gap:30px;
+        }
+
+        .service-card{
+            background:#f5f7fa;
+            padding:35px;
+            border-radius:15px;
+            text-align:center;
+            transition:0.4s;
+            box-shadow:0 5px 15px rgba(0,0,0,0.05);
+        }
+
+        .service-card:hover{
+            transform:translateY(-10px);
+        }
+
+        .service-card h3{
+            color:#00b894;
+            margin-bottom:15px;
+            font-size:24px;
+        }
+
+        .service-card p{
+            color:#555;
+        }
+
+        /* ================= STATS ================= */
+
+        .stats{
+            background:#071c35;
+            color:white;
+            padding:80px 8%;
+        }
+
+        .stats-container{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+            gap:30px;
+            text-align:center;
+        }
+
+        .stat h2{
+            font-size:50px;
+            color:#00b894;
+            margin-bottom:10px;
+        }
+
+        .stat p{
+            font-size:18px;
+        }
+
+        /* ================= TECHNOLOGIES ================= */
+
+        .technologies{
+            padding:80px 8%;
+            background:#f5f7fa;
+        }
+
+        .technologies h2{
+            text-align:center;
+            font-size:42px;
+            margin-bottom:50px;
+            color:#071c35;
+        }
+
+        .tech-container{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+            gap:30px;
+        }
+
+        .tech-card{
+            background:white;
+            border-radius:15px;
+            overflow:hidden;
+            box-shadow:0 5px 15px rgba(0,0,0,0.08);
+            transition:0.4s;
+        }
+
+        .tech-card:hover{
+            transform:translateY(-8px);
+        }
+
+        .tech-card img{
+            width:100%;
+            height:220px;
+            object-fit:cover;
+        }
+
+        .tech-content{
+            padding:25px;
+        }
+
+        .tech-content h3{
+            color:#071c35;
+            margin-bottom:15px;
+        }
+
+        .tech-content p{
+            color:#666;
+        }
+
+        /* ================= FOOTER ================= */
+
+        footer{
+            background:#071c35;
+            color:white;
+            text-align:center;
+            padding:25px;
+        }
+
+        /* ================= RESPONSIVE ================= */
+
+        @media(max-width:768px){
+
+            header{
+                flex-direction:column;
+                gap:20px;
+            }
+
+            nav ul{
+                flex-wrap:wrap;
+                justify-content:center;
+            }
+
+            .hero-content h2{
+                font-size:40px;
+            }
+
+            .hero-content p{
+                font-size:18px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header>
+
+        <div class="logo">
+
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsqngjekT3K9tuleNXgmpblGY5nq8yds55og&s" alt="GO GROUPE">
+
+            <h1>GO TELECOMS</h1>
+
+        </div>
+
+        <nav>
+
+            <ul>
+
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="projets.html">Projets</a></li>
+                <li><a href="contacts.html">Contact</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h2>GO TELECOMS</h2>
+
+            <p>
+                Connecter le futur grâce aux solutions
+                numériques et télécoms modernes.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+
+    <section class="about">
+
+        <img src="https://gogroupes.com/upload/shutterstock_95662675-800x420.jpg" alt="Télécommunication">
+
+        <div class="about-text">
+
+            <h2>Notre expertise télécom</h2>
+
+            <p>
+                GO TELECOMS développe des infrastructures
+                numériques innovantes pour accompagner
+                la transformation digitale des entreprises.
+            </p>
+
+            <p>
+                Nous intervenons dans les réseaux internet,
+                la fibre optique, les télécommunications,
+                la cybersécurité et les solutions cloud.
+            </p>
+
+            <p>
+                Notre mission est d’offrir des services
+                fiables, rapides et sécurisés à travers
+                le Sénégal et la sous-région.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- ================= SERVICES ================= -->
+
+    <section class="services">
+
+        <div class="services-title">
+
+            <h2>Nos Services Télécoms</h2>
+
+        </div>
+
+        <div class="services-container">
+
+            <div class="service-card">
+
+                <h3>Internet Haut Débit</h3>
+
+                <p>
+                    Solutions internet rapides pour
+                    entreprises et particuliers.
+                </p>
+
+            </div>
+
+            <div class="service-card">
+
+                <h3>Fibre Optique</h3>
+
+                <p>
+                    Déploiement d’infrastructures
+                    fibre optique modernes.
+                </p>
+
+            </div>
+
+            <div class="service-card">
+
+                <h3>Cybersécurité</h3>
+
+                <p>
+                    Protection des données et sécurité
+                    des systèmes numériques.
+                </p>
+
+            </div>
+
+            <div class="service-card">
+
+                <h3>Cloud & Hébergement</h3>
+
+                <p>
+                    Solutions cloud professionnelles
+                    et stockage sécurisé.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= STATS ================= -->
+
+    <section class="stats">
+
+        <div class="stats-container">
+
+            <div class="stat">
+
+                <h2>250+</h2>
+
+                <p>Sites connectés</p>
+
+            </div>
+
+            <div class="stat">
+
+                <h2>24/7</h2>
+
+                <p>Support technique</p>
+
+            </div>
+
+            <div class="stat">
+
+                <h2>99%</h2>
+
+                <p>Disponibilité réseau</p>
+
+            </div>
+
+            <div class="stat">
+
+                <h2>5G</h2>
+
+                <p>Technologies modernes</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= TECHNOLOGIES ================= -->
+
+    <section class="technologies">
+
+        <h2>Nos Technologies</h2>
+
+        <div class="tech-container">
+
+            <div class="tech-card">
+
+                <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1200&auto=format&fit=crop" alt="">
+
+                <div class="tech-content">
+
+                    <h3>Infrastructure Réseau</h3>
+
+                    <p>
+                        Déploiement de réseaux performants
+                        et sécurisés pour entreprises.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="tech-card">
+
+                <img src="https://images.unsplash.com/photo-1526379095098-d400fd0bf935?q=80&w=1200&auto=format&fit=crop" alt="">
+
+                <div class="tech-content">
+
+                    <h3>Data Center</h3>
+
+                    <p>
+                        Hébergement moderne et gestion
+                        intelligente des données.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="tech-card">
+
+                <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1200&auto=format&fit=crop" alt="">
+
+                <div class="tech-content">
+
+                    <h3>Technologies Cloud</h3>
+
+                    <p>
+                        Solutions cloud sécurisées
+                        et évolutives pour entreprises.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <p>
+            © 2026 GO TELECOMS - GO GROUPE
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

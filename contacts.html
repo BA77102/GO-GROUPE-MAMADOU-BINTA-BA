@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - GO GROUPE</title>
+
+    <style>
+
+        /* ================= RESET ================= */
+
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f5f7fa;
+            color: #222;
+            line-height: 1.7;
+        }
+
+        /* ================= HEADER ================= */
+
+        header{
+            background: #0f172a;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1{
+            color: white;
+            font-size: 30px;
+        }
+
+        nav ul{
+            display: flex;
+            gap: 25px;
+            list-style: none;
+        }
+
+        nav a{
+            text-decoration: none;
+            color: white;
+            transition: 0.3s;
+        }
+
+        nav a:hover{
+            color: #00b894;
+        }
+
+        /* ================= HERO ================= */
+
+        .hero{
+            height: 45vh;
+
+            background:
+            linear-gradient(rgba(0,0,0,0.6),
+            rgba(0,0,0,0.6)),
+            url('https://images.unsplash.com/photo-1521791136064-7986c2920216?q=80&w=1400&auto=format&fit=crop')
+            center/cover;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 20px;
+        }
+
+        .hero h2{
+            font-size: 55px;
+            margin-bottom: 15px;
+        }
+
+        .hero p{
+            font-size: 20px;
+        }
+
+        /* ================= CONTACT ================= */
+
+        .contact{
+            padding: 100px 8%;
+            background: white;
+        }
+
+        .contact-container{
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px,1fr));
+            gap: 50px;
+            align-items: start;
+        }
+
+        /* ================= INFOS ================= */
+
+        .contact-info h3{
+            font-size: 38px;
+            margin-bottom: 25px;
+            color: #111827;
+        }
+
+        .contact-info p{
+            margin-bottom: 20px;
+            color: #555;
+            font-size: 17px;
+        }
+
+        .info-box{
+            background: #f5f7fa;
+            padding: 20px;
+            border-radius: 15px;
+            margin-bottom: 20px;
+            transition: 0.3s;
+        }
+
+        .info-box:hover{
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        }
+
+        .info-box h4{
+            color: #00b894;
+            margin-bottom: 10px;
+            font-size: 22px;
+        }
+
+        /* ================= FORMULAIRE ================= */
+
+        .contact-form{
+            background: #f5f7fa;
+            padding: 35px;
+            border-radius: 20px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+        }
+
+        .contact-form h3{
+            font-size: 32px;
+            margin-bottom: 25px;
+            color: #111827;
+        }
+
+        .contact-form form{
+            display: flex;
+            flex-direction: column;
+        }
+
+        .contact-form input,
+        .contact-form textarea{
+            padding: 15px;
+            margin-bottom: 20px;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            outline: none;
+        }
+
+        .contact-form textarea{
+            resize: none;
+            height: 150px;
+        }
+
+        .btn{
+            padding: 14px;
+            border: none;
+            background: #00b894;
+            color: white;
+            font-size: 17px;
+            border-radius: 40px;
+            cursor: pointer;
+            transition: 0.3s;
+            font-weight: bold;
+        }
+
+        .btn:hover{
+            background: #019270;
+        }
+
+        /* ================= FOOTER ================= */
+
+        footer{
+            background: #0f172a;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        /* ================= RESPONSIVE ================= */
+
+        @media(max-width:768px){
+
+            header{
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav ul{
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .hero h2{
+                font-size: 40px;
+            }
+
+            .hero p{
+                font-size: 17px;
+            }
+
+            .contact{
+                padding: 70px 5%;
+            }
+
+            .contact-info,
+            .contact-form{
+                text-align: center;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header>
+
+        <h1>GO GROUPE</h1>
+
+        <nav>
+            <ul>
+                <li><a href="accueil.html">Accueil</a></li>
+                <li><a href="apropos.html">À propos</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contacts.html">Contact</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero">
+
+        <div>
+
+            <h2>Contactez-nous</h2>
+
+            <p>
+                Nous sommes à votre disposition
+                pour répondre à toutes vos questions.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+
+    <section class="contact">
+
+        <div class="contact-container">
+
+            <!-- INFOS -->
+
+            <div class="contact-info">
+
+                <h3>Nos coordonnées</h3>
+
+                <p>
+                    Contactez GO GROUPE pour toute
+                    information concernant nos services
+                    et nos projets.
+                </p>
+
+                <div class="info-box">
+
+                    <h4>Adresse</h4>
+
+                    <p>
+                        Dakar, Sénégal
+                    </p>
+
+                </div>
+
+                <div class="info-box">
+
+                    <h4>Téléphone</h4>
+
+                    <p>
+                        +221 77 000 00 00
+                    </p>
+
+                </div>
+
+                <div class="info-box">
+
+                    <h4>Email</h4>
+
+                    <p>
+                        contact@gogroupe.com
+                    </p>
+
+                </div>
+
+                <div class="info-box">
+
+                    <h4>Horaires</h4>
+
+                    <p>
+                        Lundi - Vendredi : 08h00 - 18h00
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- FORMULAIRE -->
+
+            <div class="contact-form">
+
+                <h3>Envoyer un message</h3>
+
+                <form>
+
+                    <input type="text" placeholder="Votre nom" required>
+
+                    <input type="email" placeholder="Votre email" required>
+
+                    <input type="text" placeholder="Sujet">
+
+                    <textarea placeholder="Votre message"></textarea>
+
+                    <button type="submit" class="btn">
+                        Envoyer
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <p>
+            © 2026 GO GROUPE - Tous droits réservés
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
